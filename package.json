@@ -20,7 +20,7 @@
 		"husky": "husky"
 	},
 	"dependencies": {
-		"@xynogen/pix-data": "0.5.1",
+		"@xynogen/pix-data": "0.6.3",
 		"@xynogen/pix-pretty": "1.26.0"
 	},
 	"peerDependencies": {
@@ -28,19 +28,19 @@
 		"@earendil-works/pi-tui": "*"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "2.5.14",
+		"@biomejs/biome": "2.6.11",
 		"@semantic-release/commit-analyzer": "13.0.1",
 		"@semantic-release/github": "12.0.9",
 		"@semantic-release/npm": "13.1.5",
 		"@semantic-release/release-notes-generator": "14.1.1",
-		"@types/bun": "1.4.2",
+		"@types/bun": "1.4.5",
 		"@types/node": "25.5.2",
-		"bun-types": "1.4.2",
+		"bun-types": "1.4.5",
 		"cz-conventional-changelog": "3.3.0",
 		"husky": "9.1.7",
-		"markdownlint-cli2": "0.23.2",
-		"markdownlint-cli2-formatter-pretty": "^0.0.10",
-		"typescript": "7.0.2",
+		"markdownlint-cli2": "0.25.0",
+		"markdownlint-cli2-formatter-pretty": "^0.0.11",
+		"typescript": "7.1.2",
 		"@earendil-works/pi-ai": "latest",
 		"@earendil-works/pi-coding-agent": "latest",
 		"@earendil-works/pi-tui": "latest"
